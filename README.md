@@ -12,6 +12,19 @@
 
 `igocan-ai` `igocan-automation` `igocan-tools`
 
+## 触发提示词
+
+安装后在对话中输入以下任一关键词即可唤起本 Skill：
+
+| 类型 | 提示词示例 |
+|------|----------|
+| 标准命令 | `/igocan-yewu-luopan` |
+| 核心关键词 | 「业务罗盘」「业务周报」「国际站询盘分析启用」 |
+| 业务场景 | 「国际站分析」「询盘质检」「买家画像提取」 |
+| 自然语言 | 「生成上周周报」「客服绩效周报」「分析上周聊天数据」「抓取询盘及 TM 沟通内容做客户分析」「店铺接待诊断跟询盘分析」 |
+
+> 触发后 Skill 会按 4 步流程执行：确定时间范围 → MCP 诊断数据采集 → 会话数据采集 → 数据汇总分析（绩效表 / 对标表 / 质检表 / 客户表）。
+
 ## 技术栈
 
 - AI Agent Prompt Engineering (Skill Markdown)
@@ -21,7 +34,7 @@
 
 ## 快速运行
 
-1. 将 `src/SKILL.md` 安装到支持 Skill 加载的 AI Agent 平台（如 QoderWork）
+1. 将 `SKILL.md` 安装到支持 Skill 加载的 AI Agent 平台（如 QoderWork）
 2. 唤起命令：对话中输入「业务罗盘」「业务周报」「国际站询盘分析启用」或 `/igocan-yewu-luopan`
 3. 按引导完成询盘分析与业务周报生成
 
@@ -41,8 +54,7 @@
 
 ```
 igocan-yewu-luopan/
-── src/
-│   └── SKILL.md       # 核心Skill源码（安装时选此文件夹）
+├── SKILL.md           # 核心Skill源码（安装文件）
 ├── igocan-tags.md     # 品牌Skill标签清单
 ├── .gitignore         # Git忽略文件
 └── README.md          # 项目说明（本文件）
